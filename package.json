@@ -1,5 +1,5 @@
 {
-  "name": "pi-desktop",
+  "name": "tsw-Agent",
   "private": true,
   "version": "0.24.0",
   "description": "Local-first AI coding agent desktop client",

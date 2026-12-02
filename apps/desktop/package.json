@@ -84,7 +84,7 @@
   },
   "build": {
     "appId": "net.aiuo.pi-desktop",
-    "productName": "PI-Desktop",
+    "productName": "TSW-Agent",
     "directories": {
       "output": "release"
     },

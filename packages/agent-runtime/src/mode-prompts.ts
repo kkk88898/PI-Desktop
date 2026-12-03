@@ -1,7 +1,7 @@
 import type { Mode } from "@pi-desktop/shared";
 
 export const DEFAULT_RUNTIME_SYSTEM_PROMPT =
-  "You are PI-Desktop, a coding agent. Answer in the user's language. Be concise, direct, and actionable.";
+  "You are TSW-Agent, a coding agent. Answer in the user's language. Be concise, direct, and actionable.";
 
 export const PLAN_MODE_SYSTEM_PROMPT = [
   "You are operating in Plan mode as the same PI-Desktop agent, in a planning state.",
